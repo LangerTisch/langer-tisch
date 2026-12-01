@@ -1,0 +1,468 @@
+Rhapsodie in d-Moll/D-Dur fuer Floete, Klarinette und Fagott (Stueck 34), Notenliste, Damian, 26.11.2026. 46 Takte in fuenf Abschnitten: Lento 4/4 Viertel 63 (Takte 1-6), Allegro 6/8 punktierte Viertel 92 (Takte 7-18), Andante 3/4 Viertel 72 (Takte 19-27), Presto 2/4 Viertel 152 (Takte 28-41), Lento II 4/4 Viertel 63 (Takte 42-45), Schlusstakt 46 (D-Dur).
+Kanaele: 0 Floete (Programm 73, Melodie), 1 Klarinette (Programm 71), 2 Fagott (Programm 70). Eigene Klangsynthese (additive Teiltonreihen), keine echten Instrumente. Einheit Achtel (240 Ticks).
+Zeitangabe je Ton: Einsatz in Achteln im Takt (0 ab Taktbeginn), Einsatzzeit in Sekunden ab Beginn, Dauer in Achteln, Anschlag. Akkord je halber Takt aus d-Moll, g-Moll, A-Dur, B-Dur, F-Dur, C-Dur, a-Moll; alle Toene Akkordtoene. Takt 46 Schluss D-Dur (A5, Fis4, D3).
+
+Takt 1 (Lento, 8 Achtel, Akkorde d-Moll | d-Moll):
+   Floete     @ 0 t=   0.000 s  D5 (MIDI 74)  Dauer 4  Anschlag 66
+   Floete     @ 4 t=   1.905 s  F5 (MIDI 77)  Dauer 2  Anschlag 66
+   Floete     @ 6 t=   2.857 s  D5 (MIDI 74)  Dauer 2  Anschlag 66
+   Klarinette @ 0 t=   0.000 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Klarinette @ 2 t=   0.952 s  A4 (MIDI 69)  Dauer 2  Anschlag 56
+   Klarinette @ 4 t=   1.905 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Klarinette @ 6 t=   2.857 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Fagott     @ 0 t=   0.000 s  D3 (MIDI 50)  Dauer 4  Anschlag 60
+   Fagott     @ 4 t=   1.905 s  A2 (MIDI 45)  Dauer 4  Anschlag 60
+Takt 2 (Lento, 8 Achtel, Akkorde d-Moll | g-Moll):
+   Floete     @ 0 t=   3.810 s  F5 (MIDI 77)  Dauer 4  Anschlag 66
+   Floete     @ 4 t=   5.714 s  G5 (MIDI 79)  Dauer 2  Anschlag 66
+   Floete     @ 6 t=   6.667 s  D5 (MIDI 74)  Dauer 2  Anschlag 66
+   Klarinette @ 0 t=   3.810 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Klarinette @ 2 t=   4.762 s  A4 (MIDI 69)  Dauer 2  Anschlag 56
+   Klarinette @ 4 t=   5.714 s  B4 (MIDI 70)  Dauer 2  Anschlag 56
+   Klarinette @ 6 t=   6.667 s  B4 (MIDI 70)  Dauer 2  Anschlag 56
+   Fagott     @ 0 t=   3.810 s  D3 (MIDI 50)  Dauer 4  Anschlag 60
+   Fagott     @ 4 t=   5.714 s  G2 (MIDI 43)  Dauer 4  Anschlag 60
+Takt 3 (Lento, 8 Achtel, Akkorde B-Dur | F-Dur):
+   Floete     @ 0 t=   7.619 s  D5 (MIDI 74)  Dauer 4  Anschlag 66
+   Floete     @ 4 t=   9.524 s  F5 (MIDI 77)  Dauer 2  Anschlag 66
+   Floete     @ 6 t=  10.476 s  C5 (MIDI 72)  Dauer 2  Anschlag 66
+   Klarinette @ 0 t=   7.619 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Klarinette @ 2 t=   8.571 s  B4 (MIDI 70)  Dauer 2  Anschlag 56
+   Klarinette @ 4 t=   9.524 s  A4 (MIDI 69)  Dauer 2  Anschlag 56
+   Klarinette @ 6 t=  10.476 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Fagott     @ 0 t=   7.619 s  B2 (MIDI 46)  Dauer 4  Anschlag 60
+   Fagott     @ 4 t=   9.524 s  F3 (MIDI 53)  Dauer 4  Anschlag 60
+Takt 4 (Lento, 8 Achtel, Akkorde g-Moll | A-Dur):
+   Floete     @ 0 t=  11.429 s  D5 (MIDI 74)  Dauer 4  Anschlag 66
+   Floete     @ 4 t=  13.333 s  Cis5 (MIDI 73)  Dauer 2  Anschlag 66
+   Floete     @ 6 t=  14.286 s  E5 (MIDI 76)  Dauer 2  Anschlag 66
+   Klarinette @ 0 t=  11.429 s  B4 (MIDI 70)  Dauer 2  Anschlag 56
+   Klarinette @ 2 t=  12.381 s  B4 (MIDI 70)  Dauer 2  Anschlag 56
+   Klarinette @ 4 t=  13.333 s  A4 (MIDI 69)  Dauer 2  Anschlag 56
+   Klarinette @ 6 t=  14.286 s  E4 (MIDI 64)  Dauer 2  Anschlag 56
+   Fagott     @ 0 t=  11.429 s  D3 (MIDI 50)  Dauer 4  Anschlag 60
+   Fagott     @ 4 t=  13.333 s  A3 (MIDI 57)  Dauer 4  Anschlag 60
+Takt 5 (Lento, 8 Achtel, Akkorde d-Moll | B-Dur):
+   Floete     @ 0 t=  15.238 s  F5 (MIDI 77)  Dauer 4  Anschlag 66
+   Floete     @ 4 t=  17.143 s  D5 (MIDI 74)  Dauer 2  Anschlag 66
+   Floete     @ 6 t=  18.095 s  B4 (MIDI 70)  Dauer 2  Anschlag 66
+   Klarinette @ 0 t=  15.238 s  A4 (MIDI 69)  Dauer 2  Anschlag 56
+   Klarinette @ 2 t=  16.190 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Klarinette @ 4 t=  17.143 s  F4 (MIDI 65)  Dauer 2  Anschlag 56
+   Klarinette @ 6 t=  18.095 s  D4 (MIDI 62)  Dauer 2  Anschlag 56
+   Fagott     @ 0 t=  15.238 s  D3 (MIDI 50)  Dauer 4  Anschlag 60
+   Fagott     @ 4 t=  17.143 s  B2 (MIDI 46)  Dauer 4  Anschlag 60
+Takt 6 (Lento, 8 Achtel, Akkorde A-Dur | A-Dur):
+   Floete     @ 0 t=  19.048 s  Cis5 (MIDI 73)  Dauer 8  Anschlag 66
+   Klarinette @ 0 t=  19.048 s  A4 (MIDI 69)  Dauer 2  Anschlag 56
+   Klarinette @ 2 t=  20.000 s  E4 (MIDI 64)  Dauer 2  Anschlag 56
+   Klarinette @ 4 t=  20.952 s  Cis4 (MIDI 61)  Dauer 2  Anschlag 56
+   Klarinette @ 6 t=  21.905 s  E4 (MIDI 64)  Dauer 2  Anschlag 56
+   Fagott     @ 0 t=  19.048 s  A2 (MIDI 45)  Dauer 4  Anschlag 60
+   Fagott     @ 4 t=  20.952 s  E3 (MIDI 52)  Dauer 4  Anschlag 60
+Takt 7 (Allegro, 6 Achtel, Akkorde d-Moll | d-Moll):
+   Floete     @ 0 t=  22.857 s  D5 (MIDI 74)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  23.292 s  F5 (MIDI 77)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  23.509 s  A5 (MIDI 81)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  23.944 s  F5 (MIDI 77)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  22.857 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  23.075 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  23.292 s  D5 (MIDI 74)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  23.509 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  23.727 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  23.944 s  D4 (MIDI 62)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  22.857 s  D3 (MIDI 50)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  23.509 s  D3 (MIDI 50)  Dauer 3  Anschlag 66
+Takt 8 (Allegro, 6 Achtel, Akkorde B-Dur | F-Dur):
+   Floete     @ 0 t=  24.161 s  D5 (MIDI 74)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  24.596 s  F5 (MIDI 77)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  24.814 s  C5 (MIDI 72)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  25.248 s  A4 (MIDI 69)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  24.161 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  24.379 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  24.596 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  24.814 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  25.031 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  25.248 s  C4 (MIDI 60)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  24.161 s  B2 (MIDI 46)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  24.814 s  C3 (MIDI 48)  Dauer 3  Anschlag 66
+Takt 9 (Allegro, 6 Achtel, Akkorde C-Dur | d-Moll):
+   Floete     @ 0 t=  25.466 s  C5 (MIDI 72)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  25.901 s  E5 (MIDI 76)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  26.118 s  D5 (MIDI 74)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  26.553 s  F5 (MIDI 77)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  25.466 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  25.683 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  25.901 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  26.118 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  26.335 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  26.553 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  25.466 s  C3 (MIDI 48)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  26.118 s  D3 (MIDI 50)  Dauer 3  Anschlag 66
+Takt 10 (Allegro, 6 Achtel, Akkorde g-Moll | A-Dur):
+   Floete     @ 0 t=  26.770 s  D5 (MIDI 74)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  27.205 s  G5 (MIDI 79)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  27.422 s  E5 (MIDI 76)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  27.857 s  Cis5 (MIDI 73)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  26.770 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  26.988 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  27.205 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  27.422 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  27.640 s  Cis4 (MIDI 61)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  27.857 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  26.770 s  G2 (MIDI 43)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  27.422 s  A2 (MIDI 45)  Dauer 3  Anschlag 66
+Takt 11 (Allegro, 6 Achtel, Akkorde d-Moll | g-Moll):
+   Floete     @ 0 t=  28.075 s  D5 (MIDI 74)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  28.509 s  F5 (MIDI 77)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  28.727 s  G5 (MIDI 79)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  29.161 s  D5 (MIDI 74)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  28.075 s  D4 (MIDI 62)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  28.292 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  28.509 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  28.727 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  28.944 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  29.161 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  28.075 s  D3 (MIDI 50)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  28.727 s  G3 (MIDI 55)  Dauer 3  Anschlag 66
+Takt 12 (Allegro, 6 Achtel, Akkorde B-Dur | C-Dur):
+   Floete     @ 0 t=  29.379 s  F5 (MIDI 77)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  29.814 s  D5 (MIDI 74)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  30.031 s  C5 (MIDI 72)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  30.466 s  E5 (MIDI 76)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  29.379 s  D5 (MIDI 74)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  29.596 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  29.814 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  30.031 s  C4 (MIDI 60)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  30.248 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  30.466 s  C4 (MIDI 60)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  29.379 s  B2 (MIDI 46)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  30.031 s  C3 (MIDI 48)  Dauer 3  Anschlag 66
+Takt 13 (Allegro, 6 Achtel, Akkorde F-Dur | d-Moll):
+   Floete     @ 0 t=  30.683 s  F5 (MIDI 77)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  31.118 s  A5 (MIDI 81)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  31.335 s  D5 (MIDI 74)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  31.770 s  F5 (MIDI 77)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  30.683 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  30.901 s  C4 (MIDI 60)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  31.118 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  31.335 s  D4 (MIDI 62)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  31.553 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  31.770 s  D4 (MIDI 62)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  30.683 s  F2 (MIDI 41)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  31.335 s  D3 (MIDI 50)  Dauer 3  Anschlag 66
+Takt 14 (Allegro, 6 Achtel, Akkorde g-Moll | A-Dur):
+   Floete     @ 0 t=  31.988 s  G5 (MIDI 79)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  32.422 s  D5 (MIDI 74)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  32.640 s  E5 (MIDI 76)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  33.075 s  A5 (MIDI 81)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  31.988 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  32.205 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  32.422 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  32.640 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  32.857 s  Cis4 (MIDI 61)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  33.075 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  31.988 s  B3 (MIDI 58)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  32.640 s  E3 (MIDI 52)  Dauer 3  Anschlag 66
+Takt 15 (Allegro, 6 Achtel, Akkorde d-Moll | F-Dur):
+   Floete     @ 0 t=  33.292 s  F5 (MIDI 77)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  33.727 s  D5 (MIDI 74)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  33.944 s  C5 (MIDI 72)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  34.379 s  A4 (MIDI 69)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  33.292 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  33.509 s  D4 (MIDI 62)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  33.727 s  A3 (MIDI 57)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  33.944 s  C4 (MIDI 60)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  34.162 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  34.379 s  C4 (MIDI 60)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  33.292 s  A2 (MIDI 45)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  33.944 s  F2 (MIDI 41)  Dauer 3  Anschlag 66
+Takt 16 (Allegro, 6 Achtel, Akkorde B-Dur | g-Moll):
+   Floete     @ 0 t=  34.596 s  B4 (MIDI 70)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  35.031 s  D5 (MIDI 74)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  35.248 s  G5 (MIDI 79)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  35.683 s  D5 (MIDI 74)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  34.596 s  D4 (MIDI 62)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  34.814 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  35.031 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  35.248 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  35.466 s  B4 (MIDI 70)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  35.683 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  34.596 s  B2 (MIDI 46)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  35.248 s  D3 (MIDI 50)  Dauer 3  Anschlag 66
+Takt 17 (Allegro, 6 Achtel, Akkorde C-Dur | A-Dur):
+   Floete     @ 0 t=  35.901 s  E5 (MIDI 76)  Dauer 2  Anschlag 78
+   Floete     @ 2 t=  36.335 s  G5 (MIDI 79)  Dauer 1  Anschlag 78
+   Floete     @ 3 t=  36.553 s  A5 (MIDI 81)  Dauer 2  Anschlag 78
+   Floete     @ 5 t=  36.988 s  Cis6 (MIDI 85)  Dauer 1  Anschlag 78
+   Klarinette @ 0 t=  35.901 s  G4 (MIDI 67)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  36.118 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  36.335 s  C4 (MIDI 60)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  36.553 s  Cis4 (MIDI 61)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  36.770 s  E4 (MIDI 64)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  36.988 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  35.901 s  C3 (MIDI 48)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  36.553 s  A2 (MIDI 45)  Dauer 3  Anschlag 66
+Takt 18 (Allegro, 6 Achtel, Akkorde d-Moll | d-Moll):
+   Floete     @ 0 t=  37.205 s  D6 (MIDI 86)  Dauer 6  Anschlag 78
+   Klarinette @ 0 t=  37.205 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Klarinette @ 1 t=  37.422 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 2 t=  37.640 s  D4 (MIDI 62)  Dauer 1  Anschlag 64
+   Klarinette @ 3 t=  37.857 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Klarinette @ 4 t=  38.075 s  A4 (MIDI 69)  Dauer 1  Anschlag 64
+   Klarinette @ 5 t=  38.292 s  F4 (MIDI 65)  Dauer 1  Anschlag 64
+   Fagott     @ 0 t=  37.205 s  D3 (MIDI 50)  Dauer 3  Anschlag 66
+   Fagott     @ 3 t=  37.857 s  A2 (MIDI 45)  Dauer 3  Anschlag 66
+Takt 19 (Andante, 6 Achtel, Akkorde B-Dur | B-Dur):
+   Floete     @ 0 t=  38.509 s  B5 (MIDI 82)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  39.759 s  F5 (MIDI 77)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  40.593 s  D5 (MIDI 74)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  38.509 s  B4 (MIDI 70)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  38.926 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  39.759 s  D4 (MIDI 62)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  40.176 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  38.509 s  B2 (MIDI 46)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  39.759 s  F3 (MIDI 53)  Dauer 3  Anschlag 60
+Takt 20 (Andante, 6 Achtel, Akkorde F-Dur | C-Dur):
+   Floete     @ 0 t=  41.009 s  F5 (MIDI 77)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  42.259 s  G5 (MIDI 79)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  43.093 s  E5 (MIDI 76)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  41.009 s  A4 (MIDI 69)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  41.426 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  42.259 s  E4 (MIDI 64)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  42.676 s  G4 (MIDI 67)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  41.009 s  F3 (MIDI 53)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  42.259 s  C3 (MIDI 48)  Dauer 3  Anschlag 60
+Takt 21 (Andante, 6 Achtel, Akkorde d-Moll | a-Moll):
+   Floete     @ 0 t=  43.509 s  A5 (MIDI 81)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  44.759 s  E5 (MIDI 76)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  45.593 s  C5 (MIDI 72)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  43.509 s  F4 (MIDI 65)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  43.926 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  44.759 s  E4 (MIDI 64)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  45.176 s  A3 (MIDI 57)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  43.509 s  D2 (MIDI 38)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  44.759 s  A2 (MIDI 45)  Dauer 3  Anschlag 60
+Takt 22 (Andante, 6 Achtel, Akkorde g-Moll | d-Moll):
+   Floete     @ 0 t=  46.009 s  D5 (MIDI 74)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  47.259 s  F5 (MIDI 77)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  48.093 s  D5 (MIDI 74)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  46.009 s  D4 (MIDI 62)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  46.426 s  G4 (MIDI 67)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  47.259 s  F4 (MIDI 65)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  47.676 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  46.009 s  G2 (MIDI 43)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  47.259 s  D3 (MIDI 50)  Dauer 3  Anschlag 60
+Takt 23 (Andante, 6 Achtel, Akkorde B-Dur | F-Dur):
+   Floete     @ 0 t=  48.509 s  F5 (MIDI 77)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  49.759 s  C5 (MIDI 72)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  50.593 s  A4 (MIDI 69)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  48.509 s  F4 (MIDI 65)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  48.926 s  B4 (MIDI 70)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  49.759 s  A4 (MIDI 69)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  50.176 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  48.509 s  F2 (MIDI 41)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  49.759 s  A2 (MIDI 45)  Dauer 3  Anschlag 60
+Takt 24 (Andante, 6 Achtel, Akkorde C-Dur | a-Moll):
+   Floete     @ 0 t=  51.009 s  E5 (MIDI 76)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  52.259 s  A5 (MIDI 81)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  53.093 s  E5 (MIDI 76)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  51.009 s  G4 (MIDI 67)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  51.426 s  G4 (MIDI 67)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  52.259 s  A4 (MIDI 69)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  52.676 s  E4 (MIDI 64)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  51.009 s  C3 (MIDI 48)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  52.259 s  A2 (MIDI 45)  Dauer 3  Anschlag 60
+Takt 25 (Andante, 6 Achtel, Akkorde d-Moll | g-Moll):
+   Floete     @ 0 t=  53.509 s  D5 (MIDI 74)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  54.759 s  G5 (MIDI 79)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  55.593 s  D5 (MIDI 74)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  53.509 s  F4 (MIDI 65)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  53.926 s  A4 (MIDI 69)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  54.759 s  B4 (MIDI 70)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  55.176 s  B4 (MIDI 70)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  53.509 s  D3 (MIDI 50)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  54.759 s  G2 (MIDI 43)  Dauer 3  Anschlag 60
+Takt 26 (Andante, 6 Achtel, Akkorde g-Moll | A-Dur):
+   Floete     @ 0 t=  56.009 s  B4 (MIDI 70)  Dauer 3  Anschlag 70
+   Floete     @ 3 t=  57.259 s  Cis5 (MIDI 73)  Dauer 2  Anschlag 70
+   Floete     @ 5 t=  58.093 s  E5 (MIDI 76)  Dauer 1  Anschlag 70
+   Klarinette @ 0 t=  56.009 s  G4 (MIDI 67)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  56.426 s  D4 (MIDI 62)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  57.259 s  E4 (MIDI 64)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  57.676 s  Cis4 (MIDI 61)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  56.009 s  B2 (MIDI 46)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  57.259 s  A2 (MIDI 45)  Dauer 3  Anschlag 60
+Takt 27 (Andante, 6 Achtel, Akkorde d-Moll | d-Moll):
+   Floete     @ 0 t=  58.509 s  D5 (MIDI 74)  Dauer 6  Anschlag 70
+   Klarinette @ 0 t=  58.509 s  D4 (MIDI 62)  Dauer 1  Anschlag 58
+   Klarinette @ 1 t=  58.926 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Klarinette @ 3 t=  59.759 s  A4 (MIDI 69)  Dauer 1  Anschlag 58
+   Klarinette @ 4 t=  60.176 s  F4 (MIDI 65)  Dauer 2  Anschlag 58
+   Fagott     @ 0 t=  58.509 s  A2 (MIDI 45)  Dauer 3  Anschlag 60
+   Fagott     @ 3 t=  59.759 s  D3 (MIDI 50)  Dauer 3  Anschlag 60
+Takt 28 (Presto, 4 Achtel, Akkorde d-Moll | d-Moll):
+   Floete     @ 0 t=  61.009 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  61.207 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  61.404 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  61.601 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  61.009 s  F4 (MIDI 65)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  61.404 s  D4 (MIDI 62)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  61.009 s  D3 (MIDI 50)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  61.404 s  A2 (MIDI 45)  Dauer 2  Anschlag 70
+Takt 29 (Presto, 4 Achtel, Akkorde g-Moll | g-Moll):
+   Floete     @ 0 t=  61.799 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  61.996 s  B5 (MIDI 82)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  62.194 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  62.391 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  61.799 s  G4 (MIDI 67)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  62.194 s  B4 (MIDI 70)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  61.799 s  G2 (MIDI 43)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  62.194 s  D3 (MIDI 50)  Dauer 2  Anschlag 70
+Takt 30 (Presto, 4 Achtel, Akkorde A-Dur | A-Dur):
+   Floete     @ 0 t=  62.588 s  E5 (MIDI 76)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  62.786 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  62.983 s  Cis6 (MIDI 85)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  63.180 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  62.588 s  A4 (MIDI 69)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  62.983 s  A4 (MIDI 69)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  62.588 s  A2 (MIDI 45)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  62.983 s  E3 (MIDI 52)  Dauer 2  Anschlag 70
+Takt 31 (Presto, 4 Achtel, Akkorde d-Moll | B-Dur):
+   Floete     @ 0 t=  63.378 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  63.575 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  63.772 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  63.970 s  B5 (MIDI 82)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  63.378 s  A4 (MIDI 69)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  63.772 s  F4 (MIDI 65)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  63.378 s  F3 (MIDI 53)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  63.772 s  B2 (MIDI 46)  Dauer 2  Anschlag 70
+Takt 32 (Presto, 4 Achtel, Akkorde F-Dur | C-Dur):
+   Floete     @ 0 t=  64.167 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  64.365 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  64.562 s  E5 (MIDI 76)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  64.759 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  64.167 s  F4 (MIDI 65)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  64.562 s  G4 (MIDI 67)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  64.167 s  A3 (MIDI 57)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  64.562 s  C3 (MIDI 48)  Dauer 2  Anschlag 70
+Takt 33 (Presto, 4 Achtel, Akkorde d-Moll | d-Moll):
+   Floete     @ 0 t=  64.957 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  65.154 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  65.351 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  65.549 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  64.957 s  F4 (MIDI 65)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  65.351 s  A4 (MIDI 69)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  64.957 s  A2 (MIDI 45)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  65.351 s  D3 (MIDI 50)  Dauer 2  Anschlag 70
+Takt 34 (Presto, 4 Achtel, Akkorde g-Moll | A-Dur):
+   Floete     @ 0 t=  65.746 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  65.944 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  66.141 s  E5 (MIDI 76)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  66.338 s  Cis5 (MIDI 73)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  65.746 s  G4 (MIDI 67)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  66.141 s  E4 (MIDI 64)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  65.746 s  D3 (MIDI 50)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  66.141 s  A2 (MIDI 45)  Dauer 2  Anschlag 70
+Takt 35 (Presto, 4 Achtel, Akkorde B-Dur | g-Moll):
+   Floete     @ 0 t=  66.536 s  B4 (MIDI 70)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  66.733 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  66.930 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  67.128 s  B5 (MIDI 82)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  66.536 s  D4 (MIDI 62)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  66.930 s  B3 (MIDI 58)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  66.536 s  B2 (MIDI 46)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  66.930 s  G2 (MIDI 43)  Dauer 2  Anschlag 70
+Takt 36 (Presto, 4 Achtel, Akkorde F-Dur | C-Dur):
+   Floete     @ 0 t=  67.325 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  67.522 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  67.720 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  67.917 s  E5 (MIDI 76)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  67.325 s  F4 (MIDI 65)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  67.720 s  C4 (MIDI 60)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  67.325 s  A2 (MIDI 45)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  67.720 s  C3 (MIDI 48)  Dauer 2  Anschlag 70
+Takt 37 (Presto, 4 Achtel, Akkorde d-Moll | a-Moll):
+   Floete     @ 0 t=  68.115 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  68.312 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  68.509 s  C5 (MIDI 72)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  68.707 s  E5 (MIDI 76)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  68.115 s  F4 (MIDI 65)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  68.509 s  E4 (MIDI 64)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  68.115 s  D3 (MIDI 50)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  68.509 s  A2 (MIDI 45)  Dauer 2  Anschlag 70
+Takt 38 (Presto, 4 Achtel, Akkorde g-Moll | B-Dur):
+   Floete     @ 0 t=  68.904 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  69.101 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  69.299 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  69.496 s  B5 (MIDI 82)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  68.904 s  G4 (MIDI 67)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  69.299 s  D4 (MIDI 62)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  68.904 s  B2 (MIDI 46)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  69.299 s  F2 (MIDI 41)  Dauer 2  Anschlag 70
+Takt 39 (Presto, 4 Achtel, Akkorde A-Dur | A-Dur):
+   Floete     @ 0 t=  69.694 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  69.891 s  Cis6 (MIDI 85)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  70.088 s  A5 (MIDI 81)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  70.286 s  E5 (MIDI 76)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  69.694 s  A4 (MIDI 69)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  70.088 s  Cis5 (MIDI 73)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  69.694 s  A2 (MIDI 45)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  70.088 s  E2 (MIDI 40)  Dauer 2  Anschlag 70
+Takt 40 (Presto, 4 Achtel, Akkorde d-Moll | g-Moll):
+   Floete     @ 0 t=  70.483 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Floete     @ 1 t=  70.680 s  F5 (MIDI 77)  Dauer 1  Anschlag 84
+   Floete     @ 2 t=  70.878 s  G5 (MIDI 79)  Dauer 1  Anschlag 84
+   Floete     @ 3 t=  71.075 s  D5 (MIDI 74)  Dauer 1  Anschlag 84
+   Klarinette @ 0 t=  70.483 s  A4 (MIDI 69)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  70.878 s  G4 (MIDI 67)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  70.483 s  D3 (MIDI 50)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  70.878 s  B3 (MIDI 58)  Dauer 2  Anschlag 70
+Takt 41 (Presto, 4 Achtel, Akkorde A-Dur | A-Dur):
+   Floete     @ 0 t=  71.272 s  E5 (MIDI 76)  Dauer 4  Anschlag 84
+   Klarinette @ 0 t=  71.272 s  E4 (MIDI 64)  Dauer 2  Anschlag 68
+   Klarinette @ 2 t=  71.667 s  A4 (MIDI 69)  Dauer 2  Anschlag 68
+   Fagott     @ 0 t=  71.272 s  Cis3 (MIDI 49)  Dauer 2  Anschlag 70
+   Fagott     @ 2 t=  71.667 s  E3 (MIDI 52)  Dauer 2  Anschlag 70
+Takt 42 (Lento II, 8 Achtel, Akkorde d-Moll | d-Moll):
+   Floete     @ 0 t=  72.062 s  F5 (MIDI 77)  Dauer 4  Anschlag 62
+   Floete     @ 4 t=  73.967 s  D5 (MIDI 74)  Dauer 2  Anschlag 62
+   Floete     @ 6 t=  74.919 s  A4 (MIDI 69)  Dauer 2  Anschlag 62
+   Klarinette @ 0 t=  72.062 s  F4 (MIDI 65)  Dauer 2  Anschlag 54
+   Klarinette @ 2 t=  73.014 s  A4 (MIDI 69)  Dauer 2  Anschlag 54
+   Klarinette @ 4 t=  73.967 s  D4 (MIDI 62)  Dauer 2  Anschlag 54
+   Klarinette @ 6 t=  74.919 s  F4 (MIDI 65)  Dauer 2  Anschlag 54
+   Fagott     @ 0 t=  72.062 s  D3 (MIDI 50)  Dauer 4  Anschlag 58
+   Fagott     @ 4 t=  73.967 s  A2 (MIDI 45)  Dauer 4  Anschlag 58
+Takt 43 (Lento II, 8 Achtel, Akkorde g-Moll | d-Moll):
+   Floete     @ 0 t=  75.871 s  D5 (MIDI 74)  Dauer 4  Anschlag 62
+   Floete     @ 4 t=  77.776 s  F5 (MIDI 77)  Dauer 2  Anschlag 62
+   Floete     @ 6 t=  78.729 s  A5 (MIDI 81)  Dauer 2  Anschlag 62
+   Klarinette @ 0 t=  75.871 s  G4 (MIDI 67)  Dauer 2  Anschlag 54
+   Klarinette @ 2 t=  76.824 s  B4 (MIDI 70)  Dauer 2  Anschlag 54
+   Klarinette @ 4 t=  77.776 s  D5 (MIDI 74)  Dauer 2  Anschlag 54
+   Klarinette @ 6 t=  78.729 s  A4 (MIDI 69)  Dauer 2  Anschlag 54
+   Fagott     @ 0 t=  75.871 s  G2 (MIDI 43)  Dauer 4  Anschlag 58
+   Fagott     @ 4 t=  77.776 s  D3 (MIDI 50)  Dauer 4  Anschlag 58
+Takt 44 (Lento II, 8 Achtel, Akkorde B-Dur | g-Moll):
+   Floete     @ 0 t=  79.681 s  F5 (MIDI 77)  Dauer 4  Anschlag 62
+   Floete     @ 4 t=  81.586 s  G5 (MIDI 79)  Dauer 2  Anschlag 62
+   Floete     @ 6 t=  82.538 s  D5 (MIDI 74)  Dauer 2  Anschlag 62
+   Klarinette @ 0 t=  79.681 s  B4 (MIDI 70)  Dauer 2  Anschlag 54
+   Klarinette @ 2 t=  80.633 s  F4 (MIDI 65)  Dauer 2  Anschlag 54
+   Klarinette @ 4 t=  81.586 s  D4 (MIDI 62)  Dauer 2  Anschlag 54
+   Klarinette @ 6 t=  82.538 s  G4 (MIDI 67)  Dauer 2  Anschlag 54
+   Fagott     @ 0 t=  79.681 s  D3 (MIDI 50)  Dauer 4  Anschlag 58
+   Fagott     @ 4 t=  81.586 s  D3 (MIDI 50)  Dauer 4  Anschlag 58
+Takt 45 (Lento II, 8 Achtel, Akkorde A-Dur | A-Dur):
+   Floete     @ 0 t=  83.491 s  E5 (MIDI 76)  Dauer 8  Anschlag 62
+   Klarinette @ 0 t=  83.491 s  E4 (MIDI 64)  Dauer 2  Anschlag 54
+   Klarinette @ 2 t=  84.443 s  E4 (MIDI 64)  Dauer 2  Anschlag 54
+   Klarinette @ 4 t=  85.395 s  Cis4 (MIDI 61)  Dauer 2  Anschlag 54
+   Klarinette @ 6 t=  86.348 s  E4 (MIDI 64)  Dauer 2  Anschlag 54
+   Fagott     @ 0 t=  83.491 s  A2 (MIDI 45)  Dauer 4  Anschlag 58
+   Fagott     @ 4 t=  85.395 s  Cis3 (MIDI 49)  Dauer 4  Anschlag 58
+Takt 46 (Schluss, 8 Achtel, Akkord D-Dur):
+   Floete     @ 0 t=  87.300 s  A5 (MIDI 81)  Dauer 8  Anschlag 56
+   Klarinette @ 0 t=  87.300 s  Fis4 (MIDI 66)  Dauer 8  Anschlag 56
+   Fagott     @ 0 t=  87.300 s  D3 (MIDI 50)  Dauer 8  Anschlag 56

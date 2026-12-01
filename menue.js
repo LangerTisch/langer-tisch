@@ -23,7 +23,8 @@
   var struktur = [
     { text: 'Home', href: wurzel + 'index.html' },
     { text: 'Kunst', unter: [
-        { text: 'Galerie', href: schale('kunst.html') }
+        { text: 'Galerie', href: schale('kunst.html') },
+        { text: 'Musik', href: schale('kunst/musik.html') }
     ]},
     { text: 'Literatur', unter: [
         { text: 'Finde die Mitte', href: schale('buecher/finde-die-mitte/finde_die_mitte.html') }
