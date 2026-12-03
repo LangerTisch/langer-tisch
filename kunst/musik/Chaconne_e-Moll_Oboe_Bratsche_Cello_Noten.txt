@@ -1,0 +1,374 @@
+Chaconne in e-Moll/E-Dur fuer Oboe, Bratsche und Cello (Stueck 35), Notenliste, Damian, 30.11.2026. 37 Takte in fuenf Abschnitten: Largo 3/4 Viertel 50 (Takte 1-6), Allegretto 4/4 Viertel 96 (Takte 7-12), Vivace 6/8 punktierte Viertel 100 (Takte 13-22), Presto 2/4 Viertel 160 (Takte 23-32), Largo II 3/4 Viertel 48 (Takte 33-36), Schlusstakt 37 (E-Dur).
+Kanaele: 0 Oboe (Programm 68, Melodie), 1 Bratsche (Programm 41), 2 Cello (Programm 42). Eigene Klangsynthese (additive Teiltonreihen), keine echten Instrumente. Einheit Achtel (240 Ticks).
+Zeitangabe je Ton: Einsatz in Achteln im Takt (0 ab Taktbeginn), Einsatzzeit in Sekunden ab Beginn, Dauer in Achteln, Anschlag. Akkord je halber Takt aus e-Moll, a-Moll, H-Dur, C-Dur, D-Dur, G-Dur, h-Moll; alle Toene Akkordtoene. Takt 37 Schluss E-Dur (H5, Gis4, E3).
+
+Takt 1 (Largo, 6 Achtel, Akkorde e-Moll | e-Moll):
+   Oboe       @ 0 t=   0.000 s  E5 (MIDI 76)  Dauer 3  Anschlag 62
+   Oboe       @ 3 t=   1.800 s  G5 (MIDI 79)  Dauer 2  Anschlag 62
+   Oboe       @ 5 t=   3.000 s  E5 (MIDI 76)  Dauer 1  Anschlag 62
+   Bratsche   @ 0 t=   0.000 s  G4 (MIDI 67)  Dauer 2  Anschlag 52
+   Bratsche   @ 2 t=   1.200 s  H4 (MIDI 71)  Dauer 2  Anschlag 52
+   Bratsche   @ 4 t=   2.400 s  G4 (MIDI 67)  Dauer 2  Anschlag 52
+   Cello      @ 0 t=   0.000 s  E3 (MIDI 52)  Dauer 3  Anschlag 56
+   Cello      @ 3 t=   1.800 s  H2 (MIDI 47)  Dauer 3  Anschlag 56
+Takt 2 (Largo, 6 Achtel, Akkorde e-Moll | a-Moll):
+   Oboe       @ 0 t=   3.600 s  G5 (MIDI 79)  Dauer 3  Anschlag 62
+   Oboe       @ 3 t=   5.400 s  E5 (MIDI 76)  Dauer 2  Anschlag 62
+   Oboe       @ 5 t=   6.600 s  C5 (MIDI 72)  Dauer 1  Anschlag 62
+   Bratsche   @ 0 t=   3.600 s  H4 (MIDI 71)  Dauer 2  Anschlag 52
+   Bratsche   @ 2 t=   4.800 s  E4 (MIDI 64)  Dauer 2  Anschlag 52
+   Bratsche   @ 4 t=   6.000 s  A4 (MIDI 69)  Dauer 2  Anschlag 52
+   Cello      @ 0 t=   3.600 s  E3 (MIDI 52)  Dauer 3  Anschlag 56
+   Cello      @ 3 t=   5.400 s  A2 (MIDI 45)  Dauer 3  Anschlag 56
+Takt 3 (Largo, 6 Achtel, Akkorde C-Dur | G-Dur):
+   Oboe       @ 0 t=   7.200 s  E5 (MIDI 76)  Dauer 3  Anschlag 62
+   Oboe       @ 3 t=   9.000 s  G5 (MIDI 79)  Dauer 2  Anschlag 62
+   Oboe       @ 5 t=  10.200 s  D5 (MIDI 74)  Dauer 1  Anschlag 62
+   Bratsche   @ 0 t=   7.200 s  G4 (MIDI 67)  Dauer 2  Anschlag 52
+   Bratsche   @ 2 t=   8.400 s  G4 (MIDI 67)  Dauer 2  Anschlag 52
+   Bratsche   @ 4 t=   9.600 s  H4 (MIDI 71)  Dauer 2  Anschlag 52
+   Cello      @ 0 t=   7.200 s  C3 (MIDI 48)  Dauer 3  Anschlag 56
+   Cello      @ 3 t=   9.000 s  G2 (MIDI 43)  Dauer 3  Anschlag 56
+Takt 4 (Largo, 6 Achtel, Akkorde a-Moll | C-Dur):
+   Oboe       @ 0 t=  10.800 s  E5 (MIDI 76)  Dauer 3  Anschlag 62
+   Oboe       @ 3 t=  12.600 s  G5 (MIDI 79)  Dauer 2  Anschlag 62
+   Oboe       @ 5 t=  13.800 s  E5 (MIDI 76)  Dauer 1  Anschlag 62
+   Bratsche   @ 0 t=  10.800 s  A4 (MIDI 69)  Dauer 2  Anschlag 52
+   Bratsche   @ 2 t=  12.000 s  E4 (MIDI 64)  Dauer 2  Anschlag 52
+   Bratsche   @ 4 t=  13.200 s  G4 (MIDI 67)  Dauer 2  Anschlag 52
+   Cello      @ 0 t=  10.800 s  C3 (MIDI 48)  Dauer 3  Anschlag 56
+   Cello      @ 3 t=  12.600 s  C3 (MIDI 48)  Dauer 3  Anschlag 56
+Takt 5 (Largo, 6 Achtel, Akkorde e-Moll | C-Dur):
+   Oboe       @ 0 t=  14.400 s  G5 (MIDI 79)  Dauer 3  Anschlag 62
+   Oboe       @ 3 t=  16.200 s  E5 (MIDI 76)  Dauer 2  Anschlag 62
+   Oboe       @ 5 t=  17.400 s  C5 (MIDI 72)  Dauer 1  Anschlag 62
+   Bratsche   @ 0 t=  14.400 s  G4 (MIDI 67)  Dauer 2  Anschlag 52
+   Bratsche   @ 2 t=  15.600 s  G4 (MIDI 67)  Dauer 2  Anschlag 52
+   Bratsche   @ 4 t=  16.800 s  E4 (MIDI 64)  Dauer 2  Anschlag 52
+   Cello      @ 0 t=  14.400 s  E3 (MIDI 52)  Dauer 3  Anschlag 56
+   Cello      @ 3 t=  16.200 s  C3 (MIDI 48)  Dauer 3  Anschlag 56
+Takt 6 (Largo, 6 Achtel, Akkorde H-Dur | H-Dur):
+   Oboe       @ 0 t=  18.000 s  Es5 (MIDI 75)  Dauer 6  Anschlag 62
+   Bratsche   @ 0 t=  18.000 s  H4 (MIDI 71)  Dauer 2  Anschlag 52
+   Bratsche   @ 2 t=  19.200 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 52
+   Bratsche   @ 4 t=  20.400 s  Es4 (MIDI 63)  Dauer 2  Anschlag 52
+   Cello      @ 0 t=  18.000 s  H2 (MIDI 47)  Dauer 3  Anschlag 56
+   Cello      @ 3 t=  19.800 s  Fis2 (MIDI 42)  Dauer 3  Anschlag 56
+Takt 7 (Allegretto, 8 Achtel, Akkorde e-Moll | e-Moll):
+   Oboe       @ 0 t=  21.600 s  E5 (MIDI 76)  Dauer 2  Anschlag 74
+   Oboe       @ 2 t=  22.225 s  G5 (MIDI 79)  Dauer 1  Anschlag 74
+   Oboe       @ 3 t=  22.538 s  H5 (MIDI 83)  Dauer 1  Anschlag 74
+   Oboe       @ 4 t=  22.850 s  G5 (MIDI 79)  Dauer 2  Anschlag 74
+   Oboe       @ 6 t=  23.475 s  E5 (MIDI 76)  Dauer 2  Anschlag 74
+   Bratsche   @ 0 t=  21.600 s  G4 (MIDI 67)  Dauer 2  Anschlag 62
+   Bratsche   @ 2 t=  22.225 s  H4 (MIDI 71)  Dauer 2  Anschlag 62
+   Bratsche   @ 4 t=  22.850 s  E4 (MIDI 64)  Dauer 2  Anschlag 62
+   Bratsche   @ 6 t=  23.475 s  E4 (MIDI 64)  Dauer 2  Anschlag 62
+   Cello      @ 0 t=  21.600 s  E3 (MIDI 52)  Dauer 4  Anschlag 64
+   Cello      @ 4 t=  22.850 s  H2 (MIDI 47)  Dauer 4  Anschlag 64
+Takt 8 (Allegretto, 8 Achtel, Akkorde C-Dur | G-Dur):
+   Oboe       @ 0 t=  24.100 s  G5 (MIDI 79)  Dauer 2  Anschlag 74
+   Oboe       @ 2 t=  24.725 s  E5 (MIDI 76)  Dauer 1  Anschlag 74
+   Oboe       @ 3 t=  25.038 s  C5 (MIDI 72)  Dauer 1  Anschlag 74
+   Oboe       @ 4 t=  25.350 s  D5 (MIDI 74)  Dauer 2  Anschlag 74
+   Oboe       @ 6 t=  25.975 s  G5 (MIDI 79)  Dauer 2  Anschlag 74
+   Bratsche   @ 0 t=  24.100 s  E4 (MIDI 64)  Dauer 2  Anschlag 62
+   Bratsche   @ 2 t=  24.725 s  G4 (MIDI 67)  Dauer 2  Anschlag 62
+   Bratsche   @ 4 t=  25.350 s  H4 (MIDI 71)  Dauer 2  Anschlag 62
+   Bratsche   @ 6 t=  25.975 s  G4 (MIDI 67)  Dauer 2  Anschlag 62
+   Cello      @ 0 t=  24.100 s  C3 (MIDI 48)  Dauer 4  Anschlag 64
+   Cello      @ 4 t=  25.350 s  G2 (MIDI 43)  Dauer 4  Anschlag 64
+Takt 9 (Allegretto, 8 Achtel, Akkorde D-Dur | e-Moll):
+   Oboe       @ 0 t=  26.600 s  D5 (MIDI 74)  Dauer 2  Anschlag 74
+   Oboe       @ 2 t=  27.225 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 74
+   Oboe       @ 3 t=  27.538 s  A5 (MIDI 81)  Dauer 1  Anschlag 74
+   Oboe       @ 4 t=  27.850 s  H5 (MIDI 83)  Dauer 2  Anschlag 74
+   Oboe       @ 6 t=  28.475 s  G5 (MIDI 79)  Dauer 2  Anschlag 74
+   Bratsche   @ 0 t=  26.600 s  A4 (MIDI 69)  Dauer 2  Anschlag 62
+   Bratsche   @ 2 t=  27.225 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 62
+   Bratsche   @ 4 t=  27.850 s  H4 (MIDI 71)  Dauer 2  Anschlag 62
+   Bratsche   @ 6 t=  28.475 s  H4 (MIDI 71)  Dauer 2  Anschlag 62
+   Cello      @ 0 t=  26.600 s  Fis3 (MIDI 54)  Dauer 4  Anschlag 64
+   Cello      @ 4 t=  27.850 s  E3 (MIDI 52)  Dauer 4  Anschlag 64
+Takt 10 (Allegretto, 8 Achtel, Akkorde a-Moll | H-Dur):
+   Oboe       @ 0 t=  29.100 s  A5 (MIDI 81)  Dauer 2  Anschlag 74
+   Oboe       @ 2 t=  29.725 s  E5 (MIDI 76)  Dauer 1  Anschlag 74
+   Oboe       @ 3 t=  30.038 s  C5 (MIDI 72)  Dauer 1  Anschlag 74
+   Oboe       @ 4 t=  30.350 s  Fis5 (MIDI 78)  Dauer 2  Anschlag 74
+   Oboe       @ 6 t=  30.975 s  Es5 (MIDI 75)  Dauer 2  Anschlag 74
+   Bratsche   @ 0 t=  29.100 s  E4 (MIDI 64)  Dauer 2  Anschlag 62
+   Bratsche   @ 2 t=  29.725 s  E4 (MIDI 64)  Dauer 2  Anschlag 62
+   Bratsche   @ 4 t=  30.350 s  H4 (MIDI 71)  Dauer 2  Anschlag 62
+   Bratsche   @ 6 t=  30.975 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 62
+   Cello      @ 0 t=  29.100 s  C3 (MIDI 48)  Dauer 4  Anschlag 64
+   Cello      @ 4 t=  30.350 s  H2 (MIDI 47)  Dauer 4  Anschlag 64
+Takt 11 (Allegretto, 8 Achtel, Akkorde e-Moll | a-Moll):
+   Oboe       @ 0 t=  31.600 s  E5 (MIDI 76)  Dauer 2  Anschlag 74
+   Oboe       @ 2 t=  32.225 s  G5 (MIDI 79)  Dauer 1  Anschlag 74
+   Oboe       @ 3 t=  32.538 s  H5 (MIDI 83)  Dauer 1  Anschlag 74
+   Oboe       @ 4 t=  32.850 s  A5 (MIDI 81)  Dauer 2  Anschlag 74
+   Oboe       @ 6 t=  33.475 s  E5 (MIDI 76)  Dauer 2  Anschlag 74
+   Bratsche   @ 0 t=  31.600 s  G4 (MIDI 67)  Dauer 2  Anschlag 62
+   Bratsche   @ 2 t=  32.225 s  G4 (MIDI 67)  Dauer 2  Anschlag 62
+   Bratsche   @ 4 t=  32.850 s  C4 (MIDI 60)  Dauer 2  Anschlag 62
+   Bratsche   @ 6 t=  33.475 s  E4 (MIDI 64)  Dauer 2  Anschlag 62
+   Cello      @ 0 t=  31.600 s  E3 (MIDI 52)  Dauer 4  Anschlag 64
+   Cello      @ 4 t=  32.850 s  A3 (MIDI 57)  Dauer 4  Anschlag 64
+Takt 12 (Allegretto, 8 Achtel, Akkorde e-Moll | H-Dur):
+   Oboe       @ 0 t=  34.100 s  H5 (MIDI 83)  Dauer 8  Anschlag 74
+   Bratsche   @ 0 t=  34.100 s  G4 (MIDI 67)  Dauer 2  Anschlag 62
+   Bratsche   @ 2 t=  34.725 s  G4 (MIDI 67)  Dauer 2  Anschlag 62
+   Bratsche   @ 4 t=  35.350 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 62
+   Bratsche   @ 6 t=  35.975 s  Es4 (MIDI 63)  Dauer 2  Anschlag 62
+   Cello      @ 0 t=  34.100 s  E3 (MIDI 52)  Dauer 4  Anschlag 64
+   Cello      @ 4 t=  35.350 s  H2 (MIDI 47)  Dauer 4  Anschlag 64
+Takt 13 (Vivace, 6 Achtel, Akkorde e-Moll | e-Moll):
+   Oboe       @ 0 t=  36.600 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  36.800 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  37.000 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  37.200 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  37.400 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  37.600 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  36.600 s  G4 (MIDI 67)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  36.800 s  H4 (MIDI 71)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  37.200 s  G4 (MIDI 67)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  37.400 s  E4 (MIDI 64)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  36.600 s  G3 (MIDI 55)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  37.200 s  G3 (MIDI 55)  Dauer 3  Anschlag 68
+Takt 14 (Vivace, 6 Achtel, Akkorde C-Dur | G-Dur):
+   Oboe       @ 0 t=  37.800 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  38.000 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  38.200 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  38.400 s  D5 (MIDI 74)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  38.600 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  38.800 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  37.800 s  E4 (MIDI 64)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  38.000 s  C4 (MIDI 60)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  38.400 s  G4 (MIDI 67)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  38.600 s  G4 (MIDI 67)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  37.800 s  C3 (MIDI 48)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  38.400 s  G2 (MIDI 43)  Dauer 3  Anschlag 68
+Takt 15 (Vivace, 6 Achtel, Akkorde D-Dur | h-Moll):
+   Oboe       @ 0 t=  39.000 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  39.200 s  A5 (MIDI 81)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  39.400 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  39.600 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  39.800 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  40.000 s  D5 (MIDI 74)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  39.000 s  Fis4 (MIDI 66)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  39.200 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  39.600 s  D4 (MIDI 62)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  39.800 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  39.000 s  D3 (MIDI 50)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  39.600 s  H2 (MIDI 47)  Dauer 3  Anschlag 68
+Takt 16 (Vivace, 6 Achtel, Akkorde a-Moll | H-Dur):
+   Oboe       @ 0 t=  40.200 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  40.400 s  C5 (MIDI 72)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  40.600 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  40.800 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  41.000 s  Es5 (MIDI 75)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  41.200 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  40.200 s  A4 (MIDI 69)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  40.400 s  E4 (MIDI 64)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  40.800 s  H3 (MIDI 59)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  41.000 s  Es4 (MIDI 63)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  40.200 s  A2 (MIDI 45)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  40.800 s  Es3 (MIDI 51)  Dauer 3  Anschlag 68
+Takt 17 (Vivace, 6 Achtel, Akkorde e-Moll | G-Dur):
+   Oboe       @ 0 t=  41.400 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  41.600 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  41.800 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  42.000 s  D5 (MIDI 74)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  42.200 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  42.400 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  41.400 s  G4 (MIDI 67)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  41.600 s  G4 (MIDI 67)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  42.000 s  G4 (MIDI 67)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  42.200 s  D4 (MIDI 62)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  41.400 s  E3 (MIDI 52)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  42.000 s  G3 (MIDI 55)  Dauer 3  Anschlag 68
+Takt 18 (Vivace, 6 Achtel, Akkorde C-Dur | D-Dur):
+   Oboe       @ 0 t=  42.600 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  42.800 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  43.000 s  C5 (MIDI 72)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  43.200 s  D5 (MIDI 74)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  43.400 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  43.600 s  A5 (MIDI 81)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  42.600 s  E4 (MIDI 64)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  42.800 s  G4 (MIDI 67)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  43.200 s  Fis4 (MIDI 66)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  43.400 s  A4 (MIDI 69)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  42.600 s  G2 (MIDI 43)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  43.200 s  D3 (MIDI 50)  Dauer 3  Anschlag 68
+Takt 19 (Vivace, 6 Achtel, Akkorde e-Moll | a-Moll):
+   Oboe       @ 0 t=  43.800 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  44.000 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  44.200 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  44.400 s  A5 (MIDI 81)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  44.600 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  44.800 s  C5 (MIDI 72)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  43.800 s  H4 (MIDI 71)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  44.000 s  G4 (MIDI 67)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  44.400 s  E4 (MIDI 64)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  44.600 s  A4 (MIDI 69)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  43.800 s  H2 (MIDI 47)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  44.400 s  A2 (MIDI 45)  Dauer 3  Anschlag 68
+Takt 20 (Vivace, 6 Achtel, Akkorde h-Moll | H-Dur):
+   Oboe       @ 0 t=  45.000 s  D5 (MIDI 74)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  45.200 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  45.400 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  45.600 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  45.800 s  Es5 (MIDI 75)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  46.000 s  H4 (MIDI 71)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  45.000 s  Fis4 (MIDI 66)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  45.200 s  H4 (MIDI 71)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  45.600 s  H4 (MIDI 71)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  45.800 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  45.000 s  H2 (MIDI 47)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  45.600 s  H2 (MIDI 47)  Dauer 3  Anschlag 68
+Takt 21 (Vivace, 6 Achtel, Akkorde e-Moll | C-Dur):
+   Oboe       @ 0 t=  46.200 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 1 t=  46.400 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 2 t=  46.600 s  H5 (MIDI 83)  Dauer 1  Anschlag 80
+   Oboe       @ 3 t=  46.800 s  G5 (MIDI 79)  Dauer 1  Anschlag 80
+   Oboe       @ 4 t=  47.000 s  E5 (MIDI 76)  Dauer 1  Anschlag 80
+   Oboe       @ 5 t=  47.200 s  C5 (MIDI 72)  Dauer 1  Anschlag 80
+   Bratsche   @ 0 t=  46.200 s  G4 (MIDI 67)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  46.400 s  G4 (MIDI 67)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  46.800 s  C4 (MIDI 60)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  47.000 s  E4 (MIDI 64)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  46.200 s  G2 (MIDI 43)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  46.800 s  C3 (MIDI 48)  Dauer 3  Anschlag 68
+Takt 22 (Vivace, 6 Achtel, Akkorde H-Dur | H-Dur):
+   Oboe       @ 0 t=  47.400 s  Es5 (MIDI 75)  Dauer 6  Anschlag 80
+   Bratsche   @ 0 t=  47.400 s  H4 (MIDI 71)  Dauer 1  Anschlag 66
+   Bratsche   @ 1 t=  47.600 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 66
+   Bratsche   @ 3 t=  48.000 s  Es4 (MIDI 63)  Dauer 1  Anschlag 66
+   Bratsche   @ 4 t=  48.200 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 66
+   Cello      @ 0 t=  47.400 s  H2 (MIDI 47)  Dauer 3  Anschlag 68
+   Cello      @ 3 t=  48.000 s  Fis2 (MIDI 42)  Dauer 3  Anschlag 68
+Takt 23 (Presto, 4 Achtel, Akkorde e-Moll | e-Moll):
+   Oboe       @ 0 t=  48.600 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  48.788 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  48.975 s  H5 (MIDI 83)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  49.163 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  48.600 s  H4 (MIDI 71)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  48.975 s  H4 (MIDI 71)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  48.600 s  G2 (MIDI 43)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  48.975 s  G3 (MIDI 55)  Dauer 2  Anschlag 72
+Takt 24 (Presto, 4 Achtel, Akkorde a-Moll | a-Moll):
+   Oboe       @ 0 t=  49.350 s  A5 (MIDI 81)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  49.538 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  49.725 s  C5 (MIDI 72)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  49.913 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  49.350 s  A4 (MIDI 69)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  49.725 s  E4 (MIDI 64)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  49.350 s  A2 (MIDI 45)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  49.725 s  E3 (MIDI 52)  Dauer 2  Anschlag 72
+Takt 25 (Presto, 4 Achtel, Akkorde H-Dur | H-Dur):
+   Oboe       @ 0 t=  50.100 s  Es5 (MIDI 75)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  50.288 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  50.475 s  H5 (MIDI 83)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  50.663 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  50.100 s  H4 (MIDI 71)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  50.475 s  H4 (MIDI 71)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  50.100 s  H2 (MIDI 47)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  50.475 s  Fis3 (MIDI 54)  Dauer 2  Anschlag 72
+Takt 26 (Presto, 4 Achtel, Akkorde e-Moll | G-Dur):
+   Oboe       @ 0 t=  50.850 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  51.038 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  51.225 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  51.413 s  D5 (MIDI 74)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  50.850 s  G4 (MIDI 67)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  51.225 s  D4 (MIDI 62)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  50.850 s  E3 (MIDI 52)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  51.225 s  H2 (MIDI 47)  Dauer 2  Anschlag 72
+Takt 27 (Presto, 4 Achtel, Akkorde C-Dur | D-Dur):
+   Oboe       @ 0 t=  51.600 s  C5 (MIDI 72)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  51.788 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  51.975 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  52.163 s  D5 (MIDI 74)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  51.600 s  G4 (MIDI 67)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  51.975 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  51.600 s  E3 (MIDI 52)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  51.975 s  Fis2 (MIDI 42)  Dauer 2  Anschlag 72
+Takt 28 (Presto, 4 Achtel, Akkorde e-Moll | h-Moll):
+   Oboe       @ 0 t=  52.350 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  52.538 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  52.725 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  52.913 s  H5 (MIDI 83)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  52.350 s  G4 (MIDI 67)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  52.725 s  H4 (MIDI 71)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  52.350 s  E3 (MIDI 52)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  52.725 s  H2 (MIDI 47)  Dauer 2  Anschlag 72
+Takt 29 (Presto, 4 Achtel, Akkorde a-Moll | H-Dur):
+   Oboe       @ 0 t=  53.100 s  A5 (MIDI 81)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  53.288 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  53.475 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  53.663 s  Es5 (MIDI 75)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  53.100 s  C5 (MIDI 72)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  53.475 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  53.100 s  E2 (MIDI 40)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  53.475 s  Es3 (MIDI 51)  Dauer 2  Anschlag 72
+Takt 30 (Presto, 4 Achtel, Akkorde e-Moll | C-Dur):
+   Oboe       @ 0 t=  53.850 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  54.038 s  H5 (MIDI 83)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  54.225 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  54.413 s  E5 (MIDI 76)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  53.850 s  G4 (MIDI 67)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  54.225 s  E4 (MIDI 64)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  53.850 s  H2 (MIDI 47)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  54.225 s  C3 (MIDI 48)  Dauer 2  Anschlag 72
+Takt 31 (Presto, 4 Achtel, Akkorde D-Dur | G-Dur):
+   Oboe       @ 0 t=  54.600 s  Fis5 (MIDI 78)  Dauer 1  Anschlag 88
+   Oboe       @ 1 t=  54.788 s  A5 (MIDI 81)  Dauer 1  Anschlag 88
+   Oboe       @ 2 t=  54.975 s  H5 (MIDI 83)  Dauer 1  Anschlag 88
+   Oboe       @ 3 t=  55.163 s  G5 (MIDI 79)  Dauer 1  Anschlag 88
+   Bratsche   @ 0 t=  54.600 s  A4 (MIDI 69)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  54.975 s  D4 (MIDI 62)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  54.600 s  D3 (MIDI 50)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  54.975 s  G3 (MIDI 55)  Dauer 2  Anschlag 72
+Takt 32 (Presto, 4 Achtel, Akkorde e-Moll | h-Moll):
+   Oboe       @ 0 t=  55.350 s  H5 (MIDI 83)  Dauer 4  Anschlag 88
+   Bratsche   @ 0 t=  55.350 s  G4 (MIDI 67)  Dauer 2  Anschlag 70
+   Bratsche   @ 2 t=  55.725 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 70
+   Cello      @ 0 t=  55.350 s  E3 (MIDI 52)  Dauer 2  Anschlag 72
+   Cello      @ 2 t=  55.725 s  D3 (MIDI 50)  Dauer 2  Anschlag 72
+Takt 33 (Largo II, 6 Achtel, Akkorde e-Moll | e-Moll):
+   Oboe       @ 0 t=  56.100 s  G5 (MIDI 79)  Dauer 2  Anschlag 60
+   Oboe       @ 2 t=  57.350 s  E5 (MIDI 76)  Dauer 1  Anschlag 60
+   Oboe       @ 3 t=  57.975 s  H4 (MIDI 71)  Dauer 3  Anschlag 60
+   Bratsche   @ 0 t=  56.100 s  H4 (MIDI 71)  Dauer 2  Anschlag 50
+   Bratsche   @ 2 t=  57.350 s  E4 (MIDI 64)  Dauer 2  Anschlag 50
+   Bratsche   @ 4 t=  58.600 s  H3 (MIDI 59)  Dauer 2  Anschlag 50
+   Cello      @ 0 t=  56.100 s  E3 (MIDI 52)  Dauer 3  Anschlag 54
+   Cello      @ 3 t=  57.975 s  G3 (MIDI 55)  Dauer 3  Anschlag 54
+Takt 34 (Largo II, 6 Achtel, Akkorde a-Moll | C-Dur):
+   Oboe       @ 0 t=  59.850 s  E5 (MIDI 76)  Dauer 2  Anschlag 60
+   Oboe       @ 2 t=  61.100 s  C5 (MIDI 72)  Dauer 1  Anschlag 60
+   Oboe       @ 3 t=  61.725 s  G5 (MIDI 79)  Dauer 3  Anschlag 60
+   Bratsche   @ 0 t=  59.850 s  C4 (MIDI 60)  Dauer 2  Anschlag 50
+   Bratsche   @ 2 t=  61.100 s  C4 (MIDI 60)  Dauer 2  Anschlag 50
+   Bratsche   @ 4 t=  62.350 s  G4 (MIDI 67)  Dauer 2  Anschlag 50
+   Cello      @ 0 t=  59.850 s  A2 (MIDI 45)  Dauer 3  Anschlag 54
+   Cello      @ 3 t=  61.725 s  C3 (MIDI 48)  Dauer 3  Anschlag 54
+Takt 35 (Largo II, 6 Achtel, Akkorde e-Moll | H-Dur):
+   Oboe       @ 0 t=  63.600 s  G5 (MIDI 79)  Dauer 2  Anschlag 60
+   Oboe       @ 2 t=  64.850 s  H5 (MIDI 83)  Dauer 1  Anschlag 60
+   Oboe       @ 3 t=  65.475 s  Fis5 (MIDI 78)  Dauer 3  Anschlag 60
+   Bratsche   @ 0 t=  63.600 s  H4 (MIDI 71)  Dauer 2  Anschlag 50
+   Bratsche   @ 2 t=  64.850 s  H4 (MIDI 71)  Dauer 2  Anschlag 50
+   Bratsche   @ 4 t=  66.100 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 50
+   Cello      @ 0 t=  63.600 s  E2 (MIDI 40)  Dauer 3  Anschlag 54
+   Cello      @ 3 t=  65.475 s  H2 (MIDI 47)  Dauer 3  Anschlag 54
+Takt 36 (Largo II, 6 Achtel, Akkorde H-Dur | H-Dur):
+   Oboe       @ 0 t=  67.350 s  Fis5 (MIDI 78)  Dauer 6  Anschlag 60
+   Bratsche   @ 0 t=  67.350 s  H4 (MIDI 71)  Dauer 2  Anschlag 50
+   Bratsche   @ 2 t=  68.600 s  Fis4 (MIDI 66)  Dauer 2  Anschlag 50
+   Bratsche   @ 4 t=  69.850 s  Es4 (MIDI 63)  Dauer 2  Anschlag 50
+   Cello      @ 0 t=  67.350 s  H2 (MIDI 47)  Dauer 3  Anschlag 54
+   Cello      @ 3 t=  69.225 s  Fis3 (MIDI 54)  Dauer 3  Anschlag 54
+Takt 37 (Schluss, 8 Achtel, Akkord D-Dur):
+   Oboe       @ 0 t=  71.100 s  H5 (MIDI 83)  Dauer 8  Anschlag 54
+   Bratsche   @ 0 t=  71.100 s  As4 (MIDI 68)  Dauer 8  Anschlag 54
+   Cello      @ 0 t=  71.100 s  E3 (MIDI 52)  Dauer 8  Anschlag 54
