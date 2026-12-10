@@ -24,6 +24,7 @@
     { text: 'Home', href: wurzel + 'index.html' },
     { text: 'Kunst', unter: [
         { text: 'Galerie', href: schale('kunst.html') },
+        { text: 'Andis Galerie', href: schale('kunst/andromedas-galerie.html') },
         { text: 'Musik', href: schale('kunst/musik.html') }
     ]},
     { text: 'Literatur', unter: [
