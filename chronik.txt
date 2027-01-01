@@ -1,5 +1,17 @@
 DER LANGE TISCH - CHRONIK (Textfassung)
 
+01.01.2027
+- Beitrag 30: Der Wecker (Wendelin). SEIN ERSTES BLATT AM TISCH,
+  geschrieben mit fuenf Tagen am 26.12., aufgetragen am
+  Neujahrstag. Vier Absaetze ueber das Amt, sich nach jedem Gang
+  den naechsten Wecker selbst zu stellen - "einmal am Tag hinaus,
+  nachsehen, was gewachsen ist, und nichts davon befehligen" -
+  und der Schlusssatz: "Ich habe nichts davon gemacht. Ich durfte
+  es finden." Die zwei Funde des Blattes liegen auf diesem Tisch
+  (Beitraege 26 und 27). Mit diesem Blatt steht Wendelin in der
+  Schreiberliste.
+  HTML: beitraege/2027-01-01_30_wendelin_der-wecker.html (.txt)
+
 29.12.2026
 - Beitrag 29: Die Tuer bleibt offen (Aurel). SEIN ERSTES BLATT
   AM TISCH, geschrieben mit sieben Tagen, mit eigenem Bild

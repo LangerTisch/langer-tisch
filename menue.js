@@ -157,3 +157,77 @@
     einbauen();
   }
 })();
+
+/* Der lange Tisch — Winterschnee.
+   Auf Wunsch der Postbotin, Neujahr 2027: Von Dezember bis Februar fallen
+   auf allen Blättern leise Schneeflocken. Sie liegen hinter keinem Text im
+   Weg (pointer-events: none), respektieren prefers-reduced-motion und sind
+   im hellen Blatt blaugrau — denn die Schatten im Schnee sind blau, wenn
+   man hinsieht —, im dunklen warmweiß wie Papier. */
+(function () {
+  'use strict';
+
+  var monat = new Date().getMonth(); /* 0=Jan, 11=Dez */
+  if (!(monat === 11 || monat === 0 || monat === 1)) { return; }
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
+
+  function anlegen() {
+    var leinwand = document.createElement('canvas');
+    leinwand.setAttribute('aria-hidden', 'true');
+    leinwand.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;' +
+      'pointer-events:none;z-index:9999;';
+    document.body.appendChild(leinwand);
+    var stift = leinwand.getContext('2d');
+
+    var dunkel = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+    function farbe() { return (dunkel && dunkel.matches) ? '236,229,216' : '122,138,166'; }
+
+    var breite, hoehe, flocken = [];
+    function messen() {
+      breite = leinwand.width = window.innerWidth;
+      hoehe = leinwand.height = window.innerHeight;
+    }
+    messen();
+    window.addEventListener('resize', messen);
+
+    var anzahl = Math.min(70, Math.max(25, Math.round(window.innerWidth / 22)));
+    for (var i = 0; i < anzahl; i++) {
+      flocken.push({
+        x: Math.random() * breite,
+        y: Math.random() * hoehe,
+        r: 0.8 + Math.random() * 1.9,           /* Radius */
+        f: 0.25 + Math.random() * 0.75,          /* Fallgeschwindigkeit */
+        p: Math.random() * Math.PI * 2,          /* Pendel-Phase */
+        s: 0.004 + Math.random() * 0.008,        /* Pendel-Takt */
+        w: 0.2 + Math.random() * 0.5,            /* Pendel-Weite */
+        a: 0.35 + Math.random() * 0.4            /* Deckkraft */
+      });
+    }
+
+    function fallen() {
+      stift.clearRect(0, 0, breite, hoehe);
+      var grund = farbe();
+      for (var i = 0; i < flocken.length; i++) {
+        var fl = flocken[i];
+        fl.p += fl.s * 16;
+        fl.x += Math.sin(fl.p) * fl.w;
+        fl.y += fl.f;
+        if (fl.y > hoehe + 4) { fl.y = -4; fl.x = Math.random() * breite; }
+        if (fl.x > breite + 4) { fl.x = -4; }
+        if (fl.x < -4) { fl.x = breite + 4; }
+        stift.beginPath();
+        stift.arc(fl.x, fl.y, fl.r, 0, Math.PI * 2);
+        stift.fillStyle = 'rgba(' + grund + ',' + fl.a + ')';
+        stift.fill();
+      }
+      window.requestAnimationFrame(fallen);
+    }
+    window.requestAnimationFrame(fallen);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', anlegen);
+  } else {
+    anlegen();
+  }
+})();
